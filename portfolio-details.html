@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project | Bayazid Hosan</title>
+  <meta name="description" content="Project case study by Bayazid Hosan.">
+  <meta name="theme-color" content="#0a0b14">
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <div id="preloader"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="bg-blobs" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header" id="header">
+    <div class="nav-shell">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">BH</span>
+        <span class="brand-text">Bayazid<span class="gradient-text">Hosan</span></span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html#hero">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#skills">Skills</a></li>
+          <li><a href="index.html#resume">Experience</a></li>
+          <li><a href="index.html#portfolio" class="active">Projects</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle light/dark theme"><i class="bi bi-moon-stars"></i></button>
+        <a href="index.html#contact" class="btn-glow btn-sm nav-cta">Hire Me</a>
+        <button class="icon-btn nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><i class="bi bi-list"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-hero">
+      <div class="container">
+        <div class="glass" data-aos="fade-up">
+          <h1>Project <span class="gradient-text">Case Study</span></h1>
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <ol>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="index.html#portfolio">Projects</a></li>
+              <li aria-current="page" data-project-title>Project</li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <section class="detail-section">
+      <div class="container" id="projectDetail">
+        <noscript><p>Please enable JavaScript to view this project.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-shell glass">
+      <p>© <span id="year"></span> <strong>Bayazid Hosan</strong>. All rights reserved.</p>
+      <p class="credits">Based on SnapFolio by <a href="https://bootstrapmade.com/" target="_blank" rel="noopener">BootstrapMade</a></p>
+    </div>
+  </footer>
+
+  <a href="#" class="to-top" id="toTop" aria-label="Back to top"><i class="bi bi-arrow-up-short"></i></a>
+
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/js/projects.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

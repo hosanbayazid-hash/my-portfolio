@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Service Details | Bayazid Hosan</title>
+  <meta name="description" content="Services offered by Bayazid Hosan.">
+  <meta name="theme-color" content="#0a0b14">
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <div id="preloader"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="bg-blobs" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header" id="header">
+    <div class="nav-shell">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">BH</span>
+        <span class="brand-text">Bayazid<span class="gradient-text">Hosan</span></span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html#hero">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#skills">Skills</a></li>
+          <li><a href="index.html#resume">Experience</a></li>
+          <li><a href="index.html#portfolio">Projects</a></li>
+          <li><a href="index.html#services" class="active">Services</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle light/dark theme"><i class="bi bi-moon-stars"></i></button>
+        <a href="index.html#contact" class="btn-glow btn-sm nav-cta">Hire Me</a>
+        <button class="icon-btn nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><i class="bi bi-list"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-hero">
+      <div class="container">
+        <div class="glass" data-aos="fade-up">
+          <h1>Service <span class="gradient-text">Details</span></h1>
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <ol>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="index.html#services">Services</a></li>
+              <li aria-current="page">Pattern Making &amp; Grading</li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <section class="detail-section">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <div class="detail-slider swiper init-swiper glass" data-aos="fade-up">
+              <script type="application/json" class="swiper-config">
+                { "loop": true, "speed": 600, "autoplay": { "delay": 5000 }, "slidesPerView": 1, "pagination": { "el": ".swiper-pagination", "clickable": true } }
+              </script>
+              <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="assets/img/projects/padded-jacket.jpg" alt="Padded jacket pattern and 3D development" style="aspect-ratio:16/9"></div>
+                <div class="swiper-slide"><img src="assets/img/projects/womens-belted-utility-jacket.jpg" alt="Belted utility jacket development" style="aspect-ratio:16/9"></div>
+                <div class="swiper-slide"><img src="assets/img/projects/virtual-fit-strain-analysis.jpg" alt="Virtual fit and strain analysis" style="aspect-ratio:16/9"></div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+
+            <div class="content-card glass mt-4" data-aos="fade-up">
+              <h3>Complex Pattern Making, Grading &amp; 3D Development</h3>
+              <p>I take styles from early concept to pre-production readiness: accurate 2D patterns in Lectra Modaris and TUKAdesign, multi-size grading, and CLO 3D virtual samples to check fit before cutting fabric. The result is fewer sample rounds, clear construction and correct BoM details for international buyer standards.</p>
+
+              <div class="row g-3 my-2">
+                <div class="col-md-6"><div class="feature-tile"><i class="bi bi-check2-circle gradient-text"></i><h4>Complex 2D Pattern Making</h4></div></div>
+                <div class="col-md-6"><div class="feature-tile"><i class="bi bi-check2-circle gradient-text"></i><h4>Multi-Size &amp; Placement Grading</h4></div></div>
+                <div class="col-md-6"><div class="feature-tile"><i class="bi bi-check2-circle gradient-text"></i><h4>CLO 3D Virtual Fit</h4></div></div>
+                <div class="col-md-6"><div class="feature-tile"><i class="bi bi-check2-circle gradient-text"></i><h4>Marker Making &amp; BoM Check</h4></div></div>
+              </div>
+
+              <p class="mt-3 mb-0">Experienced across men's, women's and kids' wear in woven, denim and knit, for buyers including H&amp;M, ARKET, Zara, C&amp;A and Walmart.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="side-card glass" data-aos="fade-up" data-aos-delay="100">
+              <h4>Service Information</h4>
+              <div class="side-item"><i class="bi bi-clock"></i><div><h5>Experience</h5><p>14+ years in pattern making</p></div></div>
+              <div class="side-item"><i class="bi bi-chat-square-text"></i><div><h5>Software</h5><p>Lectra Modaris, TUKAdesign, CLO 3D</p></div></div>
+              <div class="side-item"><i class="bi bi-envelope"></i><div><h5>Contact</h5><p>hosanbayazid@gmail.com</p></div></div>
+              <a href="index.html#contact" class="btn-glow w-100 mt-3">Get in Touch</a>
+            </div>
+
+            <div class="side-card glass mt-4" data-aos="fade-up" data-aos-delay="200">
+              <h4>Related Services</h4>
+              <div class="side-item"><i class="bi bi-person-check"></i><div><h5><a href="index.html#services">Technical Development &amp; Fit</a></h5><p>Develop, Fit, Size Set, Gold Seal and PP samples.</p></div></div>
+              <div class="side-item"><i class="bi bi-clipboard2-check"></i><div><h5><a href="index.html#services">PLM, BoM &amp; Construction</a></h5><p>Centric PLM, H&amp;M Supplier Portal and BoM verification.</p></div></div>
+              <div class="side-item"><i class="bi bi-people"></i><div><h5><a href="index.html#services">Leadership &amp; Coordination</a></h5><p>Pattern team supervision and buyer coordination.</p></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-shell glass">
+      <p>© <span id="year"></span> <strong>Bayazid Hosan</strong>. All rights reserved.</p>
+      <p class="credits">Based on SnapFolio by <a href="https://bootstrapmade.com/" target="_blank" rel="noopener">BootstrapMade</a></p>
+    </div>
+  </footer>
+
+  <a href="#" class="to-top" id="toTop" aria-label="Back to top"><i class="bi bi-arrow-up-short"></i></a>
+
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
